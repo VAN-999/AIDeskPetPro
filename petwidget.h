@@ -23,6 +23,8 @@ class PetWidget : public QWidget
 public:
     explicit PetWidget(QWidget *parent = nullptr);
     ~PetWidget();
+    void switchGif(const QString &gifPath);
+    void playTaskFeedback();
 signals:
     void requestInfoPanel();
 
@@ -31,7 +33,7 @@ protected:
     void mouseMoveEvent(QMouseEvent *event) override;
     void mouseReleaseEvent(QMouseEvent *event) override;
     void mouseDoubleClickEvent(QMouseEvent *event) override;
-    void contextMenuEvent(QContextMenuEvent *event) override;
+    //void contextMenuEvent(QContextMenuEvent *event) override;
     void keyPressEvent(QKeyEvent *event) override;
 
 //private slots:
@@ -53,11 +55,16 @@ private:
     QPoint m_dragStartPosition;
     bool m_dragging;
     bool m_isPlaying;
+    bool m_isClick;
+    bool m_isToolbarMode;   // 当前是否处于工具栏模式
 
     QSystemTrayIcon *m_trayIcon;
     QMenu *m_trayMenu;
     QAction *m_quitAction;
     BubbleWidget *m_bubble;
+    QString m_defaultGif;
+    QString m_toolbarGif;
+    QString m_taskFeedbackGif;
 };
 
 #endif // PETWIDGET_H

@@ -5,6 +5,8 @@
 #include <QCloseEvent>
 #include "infomodule.h"
 
+class PetWidget;  // 前向声明
+
 QT_BEGIN_NAMESPACE
 namespace Ui { class MainWindow; }
 QT_END_NAMESPACE
@@ -16,6 +18,7 @@ class MainWindow : public QMainWindow
 public:
     MainWindow(QWidget *parent = nullptr);
     ~MainWindow();
+    void setPetWidget(PetWidget *pet);
 
 protected:
     void closeEvent(QCloseEvent *event) override;
@@ -26,6 +29,7 @@ private slots:
 private:
     Ui::MainWindow *ui;
     InfoModule *infoModule;
+    PetWidget *m_petWidget;
 };
 
 #endif // MAINWINDOW_H
