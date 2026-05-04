@@ -17,13 +17,20 @@ set(PROJECT_SOURCES
         mainwindow.cpp
         mainwindow.h
         mainwindow.ui
+        infomodule.h
+        infomodule.cpp
+        infomodule.ui
+        petwidget.h
+        petwidget.cpp
+        bubblewidget.h
+        bubblewidget.cpp
+        res.qrc
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(AIDesktopPet
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
-        infomodule.h infomodule.cpp infomodule.ui
     )
 else()
     if(ANDROID)

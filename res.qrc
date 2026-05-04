@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/pet">
+        <file>yes_sir_started.gif</file>
+    </qresource>
+</RCC>
