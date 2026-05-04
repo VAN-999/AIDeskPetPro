@@ -1,11 +1,14 @@
 #include "mainwindow.h"
 #include "ui_mainwindow.h"
+#include "petwidget.h"
 #include <QCloseEvent>
 #include <QMessageBox>
+#include <QPushButton>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
+    , m_petWidget(nullptr)
 {
     ui->setupUi(this);
     setWindowTitle("🤖 AI 桌宠");
@@ -23,14 +26,25 @@ MainWindow::~MainWindow()
     delete ui;
 }
 
-// ==================== 显示窗口 ====================
+void MainWindow::setPetWidget(PetWidget *pet)
+{
+    m_petWidget = pet;
+
+    // 拿到 InfoModule 里的添加任务按钮
+    QPushButton *btnAddTask = infoModule->findChild<QPushButton*>("btnAddTask");
+    if (btnAddTask && m_petWidget) {
+        connect(btnAddTask, &QPushButton::clicked, [this]() {
+            m_petWidget->playTaskFeedback();
+        });
+    }
+}
+
 void MainWindow::showWindow()
 {
     show();
     activateWindow();
 }
 
-// ==================== 关闭事件（隐藏整个窗口） ====================
 void MainWindow::closeEvent(QCloseEvent *event)
 {
     hide();
