@@ -488,7 +488,42 @@ CMakeFiles/AIDesktopPet.dir/mainwindow.cpp.obj: \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/QStatusBar \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/qstatusbar.h \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/QWidget \
+ D:\ai_desk_pet\AIDesktopPet\petwidget.h \
+ C:/Qt/6.11.0/mingw_64/include/QtWidgets/QLabel \
+ C:/Qt/6.11.0/mingw_64/include/QtWidgets/qlabel.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/qpicture.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/qtextdocument.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/QMouseEvent \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/QContextMenuEvent \
+ C:/Qt/6.11.0/mingw_64/include/QtWidgets/QToolTip \
+ C:/Qt/6.11.0/mingw_64/include/QtWidgets/qtooltip.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/QPixmap \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/QPoint \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/QPainter \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/qpainter.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/qtextoption.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/qpen.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/QKeyEvent \
+ D:\ai_desk_pet\AIDesktopPet\bubblewidget.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/QMovie \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/qmovie.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/qimagereader.h \
+ C:/Qt/6.11.0/mingw_64/include/QtGui/qimageiohandler.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/qplugin.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/qpointer.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/qjsonobject.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/qjsonvalue.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/qcborvalue.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/qcborcommon.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/quuid.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/qjsondocument.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/qjsonparseerror.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/q20algorithm.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/qfactoryinterface.h \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/QMessageBox \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/qmessagebox.h \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/qdialog.h \
- C:/Qt/6.11.0/mingw_64/include/QtWidgets/qdialogbuttonbox.h
+ C:/Qt/6.11.0/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
+ C:/Qt/6.11.0/mingw_64/include/QtWidgets/QPushButton \
+ C:/Qt/6.11.0/mingw_64/include/QtWidgets/qpushbutton.h \
+ C:/Qt/6.11.0/mingw_64/include/QtWidgets/qabstractbutton.h

@@ -78,6 +78,8 @@ AIDesktopPet_autogen/timestamp: CMakeFiles/AIDesktopPet.dir/compiler_depend.ts
 AIDesktopPet_autogen/EWIEGA46WW/qrc_res.cpp: D:/ai_desk_pet/AIDesktopPet/res.qrc
 AIDesktopPet_autogen/EWIEGA46WW/qrc_res.cpp: CMakeFiles/AIDesktopPet_autogen.dir/AutoRcc_res_EWIEGA46WW_Info.json
 AIDesktopPet_autogen/EWIEGA46WW/qrc_res.cpp: D:/ai_desk_pet/AIDesktopPet/yes_sir_started.gif
+AIDesktopPet_autogen/EWIEGA46WW/qrc_res.cpp: D:/ai_desk_pet/AIDesktopPet/your_toolbar_gif.gif
+AIDesktopPet_autogen/EWIEGA46WW/qrc_res.cpp: D:/ai_desk_pet/AIDesktopPet/pet_task.gif
 AIDesktopPet_autogen/EWIEGA46WW/qrc_res.cpp: C:/Qt/6.11.0/mingw_64/bin/rcc.exe
 AIDesktopPet_autogen/EWIEGA46WW/qrc_res.cpp: C:/Qt/6.11.0/mingw_64/bin/rcc.exe
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\ai_desk_pet\AIDesktopPet\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic RCC for res.qrc"
