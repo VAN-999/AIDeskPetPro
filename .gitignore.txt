@@ -1,0 +1,14 @@
+build-*/
+Debug/
+Release/
+*.user
+*.autosave
+.qtcreator/
+CMakeCache.txt
+CMakeFiles/
+*.cmake
+Makefile
+*.o
+*.obj
+*.exe
+apikey.txt

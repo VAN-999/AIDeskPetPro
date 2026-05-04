@@ -1,0 +1,3 @@
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\AIDesktopPet.dir/objects.a
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\AIDesktopPet.dir/objects.a @CMakeFiles\AIDesktopPet.dir\objects1.rsp
+C:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\AIDesktopPet.dir/objects.a -Wl,--no-whole-archive -o AIDesktopPet.exe -Wl,--out-implib,libAIDesktopPet.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\AIDesktopPet.dir\linkLibs.rsp

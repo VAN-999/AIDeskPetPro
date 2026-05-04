@@ -1,0 +1,16 @@
+[05-04 21:30] AI error: Host requires authentication
+[05-04 21:34] AI error: Host requires authentication
+[05-04 21:36] AI error: Error transferring https://api.deepseek.com/chat/completions - server replied with status code 402
+[05-04 21:40] AI error: Error transferring https://api.deepseek.com/chat/completions - server replied with status code 402
+[05-04 21:48] 先花5分钟快速浏览教材目录和笔记，标记重点章节和公式
+[05-04 21:48] 集中40分钟复习第一重点章节（如导数），做3-5道基础题巩固
+[05-04 21:48] 休息10分钟后，用40分钟复习第二重点章节（如积分），做3-5道典型题
+[05-04 22:10] 用30分钟做一套六级听力真题，标记错题并分析原因。
+[05-04 22:10] 用30分钟精读一篇阅读真题，查出生词并翻译长难句。
+[05-04 22:10] 用30分钟练习翻译段落，对照范文修改并积累表达。
+[05-04 22:13] 复习力学公式与定律，整理错题本中相关例题，用时30-40分钟。
+[05-04 22:13] 完成一套物理模拟卷的选择题部分，重点练习受力分析与运动学，用时30-40分钟。
+[05-04 22:13] 针对模拟卷中的错题，查阅教材对应章节并重做一遍，用时30-40分钟。
+[04-02 22:25] 英语六级
+[05-04 22:26] 英语六级
+[05-04 22:29] 英语六级

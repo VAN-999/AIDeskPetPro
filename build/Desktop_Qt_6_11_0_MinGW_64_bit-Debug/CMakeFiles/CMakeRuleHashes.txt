@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+ff2c2210435be1e6f3c006c444cceccc AIDesktopPet_autogen/EWIEGA46WW/qrc_res.cpp
+6d53b5db6ac2d4cb21b9835dc8dca3ef AIDesktopPet_autogen/timestamp
+52d677e953e3c9cf5ad0bb89ffd3f35d CMakeFiles/AIDesktopPet_autogen

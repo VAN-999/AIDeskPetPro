@@ -10,6 +10,7 @@
 #include <QSystemTrayIcon>
 #include <QTimer>
 #include <QCloseEvent>
+#include "AIManager.h"
 
 namespace Ui {
 class InfoModule;
@@ -40,10 +41,19 @@ private slots:
     void onFetchNews();
     void onTrayIconActivated(QSystemTrayIcon::ActivationReason reason);
     void onAutoRefreshNews();
+    void on_btnAiBreakdown_clicked();
+    void on_btnAiAsk_clicked();
+    void on_btnAiPlan_clicked();
+    void onAiBreakdownReady(const QStringList &steps);
+    void onAiAnswerReady(const QString &answer);
+    void onAiPlanReady(const QString &plan);
+    void on_btnSavePrefs_clicked();
+    void on_btnCheckDelay_clicked();
 
 private:
     Ui::InfoModule *ui;
     QNetworkAccessManager *networkManager;
+    AIManager *aiManager;
 
     QMenu *contextMenu;
     QAction *actionHitokoto;
@@ -70,6 +80,10 @@ private:
     void parseNewsRss(const QByteArray &data);
     void saveTasksToFile();
     void loadTasksFromFile();
+    void savePrefs();
+    void loadPrefs();
+    void checkDelay();
+    int delayCount = 0;
 };
 
 #endif // INFOMODULE_H

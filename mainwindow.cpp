@@ -8,7 +8,7 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
-    setWindowTitle("🤖 AI 桌宠");
+    setWindowTitle("🤖 AI 桌宠 · 信息面板");
 
     infoModule = new InfoModule(this);
     setCentralWidget(infoModule);
@@ -23,18 +23,16 @@ MainWindow::~MainWindow()
     delete ui;
 }
 
-// ==================== 显示窗口 ====================
 void MainWindow::showWindow()
 {
     show();
     activateWindow();
 }
 
-// ==================== 关闭事件（隐藏整个窗口） ====================
 void MainWindow::closeEvent(QCloseEvent *event)
 {
     hide();
     QMessageBox::information(nullptr, "🤖 AI 桌宠",
-                             "我在后台陪着你～\n\n💡 双击右下角小鸟图标可以重新打开窗口");
+                             "我在后台陪着你～\n\n💡 双击桌宠可以重新打开面板");
     event->ignore();
 }
